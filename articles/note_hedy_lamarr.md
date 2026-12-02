@@ -1,4 +1,4 @@
-<!-- 公開設定(内部メモ・貼り付け対象外): JUDGE -->
+<!-- 公開設定(内部メモ・貼り付け対象外): 一部無料+一部有料・200円。無料公開範囲は冒頭〜第2章。有料ラインの設定はnote側の公開設定UIで行う -->
 　
 # ハリウッド女優ヘディ・ラマールと「周波数ホッピング」:自動ピアノから生まれた特許と、遅れて届いた評価
 　
@@ -212,5 +212,43 @@ GPSも、周波数を広く使う「スペクトラム拡散」という仲間�
 <!-- 以下、内部メモ・貼り付け対象外 -->
 　
 <!--
-MEMO
+📚 この記事に関連するおすすめアイテム(Amazon・検索リンク形式。実際の商品選定とアソシエイトID付与はユーザー側で行う)
+1. ヘディ・ラマーの伝記: https://www.amazon.co.jp/s?k=ヘディ・ラマー
+2. ドキュメンタリー『Bombshell』: https://www.amazon.co.jp/s?k=Bombshell+Hedy+Lamarr
+3. 無線通信のしくみの本: https://www.amazon.co.jp/s?k=無線通信+しくみ+本
+4. 女性発明家・女性科学者の本: https://www.amazon.co.jp/s?k=女性+科学者+伝記
+5. 古典ハリウッド映画のDVD: https://www.amazon.co.jp/s?k=ヘディ・ラマー+DVD
+
+💰 有料化判定エージェント:判定結果
+拡張余地チェック(ステップ1):5項目中4項目該当
+- ①仕組み:特許第2,292,387号(88の周波数、紙の帯)、Bluetoothの79チャネル・毎秒1,600回、1997年の無線LAN規格
+- ②人物・逸話:マンドル、メイヤー、アンタイル、1990年の『フォーブス』の記事
+- ③現代への接続:2015年のグーグルの記念ロゴ、2017年のドキュメンタリー、ウィーン市の賞(2018年〜)
+- ④比較:特許より前の類似アイデア(本文では未使用)
+- ⑤実生活:非該当
+
+| 項目 | 点 | 理由 |
+|---|---|---|
+| 独自性 | 1 | 「Wi-Fiの母」を無線LANの規格とGPSの方式で検証し、マンドルの食卓の話を本人の証言にとどめた |
+| 実用性/保存性 | 0 | 雑学の範囲 |
+| 情報密度 | 1 | 抽象的な段落は少ない |
+| 感情的フック | 1 | シティ・オブ・ベナレス号の撃沈(1940年)、『フォーブス』での「感謝もお金もない」、「そろそろだと思っていたわ」 |
+| 差別化 | 0 | 生涯の大筋は日本語の百科事典や多数の記事で読める |
+| 合計 | 3/5 | |
+
+判定:一部無料+一部有料。無料公開範囲は冒頭〜第2章(「バレエ・メカニックの作曲家」まで)。第3章「特許番号2,292,387」から有料。
+価格:200円(ベース300円、一部有料のため100円下げ)。シリーズ加点なし。
+締めの型:(b)未解決の一点(夫の食卓で何を聞き、2人のどちらがどの部分を考えたのかは確かめる手がかりがほとんどない)。
+元記事からの訂正:「Wi-Fi、Bluetooth、GPSの根幹を発明」は、Bluetoothは周波数ホッピングを使うが、いまのWi-Fiの主な方式とGPSは周波数ホッピングではないと訂正した。「軍事会議の会話をすべて記憶」は本人の証言として書き、記録がないことを明記した。「乱数でランダムに切り替え」は、紙の帯で送受信の順番をそろえる仕組みとして書いた。「キューバ危機で採用」はhedgeを付け、特許を直接もとにしたかは不明とした。「It's about time」はhedgeを付けた。おまけの「水に溶ける固形コーラ」「信号機の改良」は確認できないため使わなかった。
+タグ:元記事のタグから「#世界の謎」を外して「#女性の歴史」を加え、#コラムを加えた。
+本文(記号・空白除く、おまけ・タグ・判定欄を含まない):実測 3,730字。
+
+🎨 カバーイラスト作成用プロンプト(note推奨サイズ 1280×670、横長1.91:1)
+A 1940s Hollywood dressing room at night: an elegant vanity mirror with warm bulbs, a drafting table beside it covered with technical sketches of radio waves and a player-piano paper roll with punched holes unrolled across the desk; a vintage fountain pen and a film script lie side by side. No people. Warm amber light mixed with cool blue moonlight from a window. Painterly realism with cinematic film-noir mood, palette of gold, sepia and deep blue. Wide 1.91:1 composition, desk in the lower half, open dark space above for a title. Elegant, intelligent, high detail.
+Negative: text, legible letters, watermark, logo, faces, recognizable real people, weapons, gore, low resolution.
+
+⚠️ Opusモデルによるファクトチェックを2回実施済み
+- 1回目(本文とおまけ全体)で修正:マンドルとの結婚時の年齢を「19歳」から「18歳」に(1933年8月)。アンタイルのホルモンの記事の媒体を「新聞」から雑誌『エスクァイア』に。シティ・オブ・ベナレス号の撃沈への衝撃を「本人が語った」としていたのは出典が確認できないため「と言われています」に。任意で『サムソンとデリラ』を「1949年暮れ公開、翌1950年にかけてアメリカで最もヒット」に
+- 2回目(1回目のあとに追加・変更した文):「必ず修正」はなし。冒頭のBluetoothの記述、ドキュメンタリーの原題、発明家の日とウィーン市の賞は確認済み
+- 採点の指摘で、冒頭の「Bluetoothの技術の基礎の1つ」を本文の結論(直接もとにしたかは不明)とそろえ「同じ考え方の仕組みを使っている」に改めた。最終章の賞の列挙をおまけ⑤に移し、戦時国債と重なっていたおまけ⑤を差し替えた
 -->
