@@ -1,4 +1,4 @@
-<!-- 公開設定(内部メモ・貼り付け対象外): JUDGE -->
+<!-- 公開設定(内部メモ・貼り付け対象外): 全文有料・400円。有料ラインの設定はnote側の公開設定UIで行う -->
 　
 # 「8時59分60秒」が消える日:うるう秒はなぜ生まれ、なぜ2035年までに廃止されるのか
 　
@@ -256,5 +256,43 @@
 <!-- 以下、内部メモ・貼り付け対象外 -->
 　
 <!--
-MEMO
+📚 この記事に関連するおすすめアイテム(Amazon・検索リンク形式。実際の商品選定とアソシエイトID付与はユーザー側で行う)
+1. 電波時計: https://www.amazon.co.jp/s?k=電波時計
+2. 時間・時計の科学の本: https://www.amazon.co.jp/s?k=時間+科学+本
+3. 地球の自転・地球科学の本: https://www.amazon.co.jp/s?k=地球+自転+本
+4. 原子時計の本: https://www.amazon.co.jp/s?k=原子時計+本
+5. 天文年鑑・暦の本: https://www.amazon.co.jp/s?k=天文年鑑
+
+💰 有料化判定エージェント:判定結果
+(元記事なし。ユーザーの「有料記事3つ」の依頼でゼロから作成)
+拡張余地チェック(ステップ1):5項目中5項目該当(直近3記事は4・4・4で、5/5が3連続ではない)
+- ①一次情報:セシウム91億9,263万1,770回、IERS、2022年の第27回国際度量衡総会
+- ②人物・逸話:アグニュー(2024年『ネイチャー』)、ウェルズ(1963年のサンゴ)、スティーブンソン(2016年)、エッセンとパリー(1955年)
+- ③現代への接続:2012年のリナックスの不具合とカンタス航空、2017年のクラウドフレア、グーグルのリープ・スミア、2035年の廃止決定
+- ④比較:GPSとのずれ18秒、ロシアの2040年案、うるう年との違い
+- ⑤実生活:情報通信研究機構の時刻合わせサーバー、電波時計を夜に窓際へ、秒単位の手続きの前の確認
+
+| 項目 | 点 | 理由 |
+|---|---|---|
+| 独自性 | 1 | 日本時間の8時59分60秒、2024年の「氷の融解で負のうるう秒が2026年から2029年ごろへ」、デボン紀の1年約400日を、時間の尺度をまたいでつないだ |
+| 実用性/保存性 | 1 | 情報通信研究機構の時刻合わせサーバー、GPSとの18秒、電波時計の受信のコツ |
+| 情報密度 | 1 | 全体の7割以上が新しい情報 |
+| 感情的フック | 0 | 人物の場面が薄い(研究者は名前と結論のみ) |
+| 差別化 | 1 | 日本固有の時刻、障害の事例、気候との関係、地質時代までを1本で扱った |
+| 合計 | 4/5 | |
+
+判定:全文有料。本文5,000字以上(下記の実測)。
+価格:400円(ベース300円+シリーズ加点100円。満点でないため+100円なし、6,000字未満のため+100円なし)。シリーズ加点は、既存記事 note_year2038.md(2012年のうるう秒障害、2035年の廃止決定、Unix時間)と note_kilogram.md(同じ国際度量衡総会による単位の再定義)が直接つながり、再訪の導線になるため付けた。ただし year2038 と2012年の障害・2035年の決定の記述が一部重なる。
+締めの型:(a)読者への問いかけ。
+タグ:#科学 #時間 #地球 #雑学 #IT #コラム
+本文(記号・空白除く、おまけ・タグ・判定欄を含まない):実測 5,076字。
+
+🎨 カバーイラスト作成用プロンプト(note推奨サイズ 1280×670、横長1.91:1)
+A large classic digital station clock glowing in a dim room just before dawn, its seconds display frozen on an unusual extra moment (shown abstractly as an extra glowing segment rather than readable digits); behind the clock, through a tall window, the blue curve of the Earth seen from space with the Moon small and distant, faint concentric rings suggesting rotation. A fossil coral piece rests on the windowsill. Palette of cool blue, soft cyan and warm sunrise orange. Painterly realism with a clean, slightly surreal feel. Wide 1.91:1 composition, clock on the left third, Earth and sky on the right for a title. Contemplative, precise, high detail.
+Negative: legible text, readable numbers, watermark, logo, people, cartoon style, low resolution.
+
+⚠️ Opusモデルによるファクトチェックを2回実施済み
+- 1回目(本文とおまけ全体):「必ず修正」はなし。任意の指摘を反映:電話の時報は1955年開始時は223番で1964年に117番へ統一、見出しを「4億年前ごろの1年」に、原子時計の精度を「いまの原子時計は何千万年に1秒しか狂わない」に
+- 2回目(1回目のあとに追加・変更した文):「必ず修正」はなし。おまけ④(1955年エッセンとパリーのセシウム時計、1958年のアメリカ海軍天文台との共同測定が1秒の定義の数字に)は確認済み
+- 採点の指摘で、本文と重なっていたおまけ④(GPSと18秒)をエッセンの話に差し替えた
 -->
