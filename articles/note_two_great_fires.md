@@ -1,4 +1,4 @@
-<!-- 公開設定(内部メモ・貼り付け対象外): JUDGE -->
+<!-- 公開設定(内部メモ・貼り付け対象外): 全文有料・300円 -->
 　
 # 江戸とロンドン、9年違いの2つの大火:同じように燃えた町は、なぜ正反対の復興を選んだのか
 　
@@ -310,5 +310,41 @@
 <!-- 以下、内部メモ・貼り付け対象外 -->
 　
 <!--
-MEMO
+📚 この記事に関連するおすすめアイテム(Amazon・検索リンク形式。実際の商品選定とアソシエイトID付与はユーザー側で行う)
+1. 住宅用火災警報器: https://www.amazon.co.jp/s?k=住宅用火災警報器
+2. 家庭用消火器: https://www.amazon.co.jp/s?k=消火器+家庭用
+3. 明暦の大火・江戸の火事の本: https://www.amazon.co.jp/s?k=江戸+火事+本
+4. ピープスの日記: https://www.amazon.co.jp/s?k=ピープス+日記
+5. 防災リュック: https://www.amazon.co.jp/s?k=防災リュック
+
+💰 有料化判定エージェント:判定結果
+(元記事なし。ユーザーの「有料記事６つ」の依頼でゼロから作成)
+拡張余地チェック(ステップ1):5項目中4項目該当(⑤は消防庁の一般的な呼びかけに留まるため厳しめに非該当)
+- ①一次情報:1667年再建法の建物4区分、1658年の定火消、1720年の町火消いろは組
+- ②人物:ピープスのパルメザン、ユベールの自白、保科正之、レン、ウォートルス
+- ③現代:1872年の銀座煉瓦街、2016年の糸魚川大火(147棟)、東京都の木密地域対策
+- ④比較:記事の骨格が江戸とロンドンの対照
+
+| 項目 | 点 | 理由 |
+|---|---|---|
+| 独自性 | 1 | 土地の持ち方の差→1887年の火災保険上陸→銀座煉瓦街を一本でつなぐ分析 |
+| 実用性/保存性 | 1 | 回向院から国技館、上野広小路の由来、警報器の10年交換 |
+| 情報密度 | 1 | 要約段落は少なく7割以上が事実 |
+| 感情的フック | 1 | 「なぜ正反対の答えを選んだのか」を5章で回収 |
+| 差別化 | 0 | 個々の事実は「明暦の大火」「ロンドン大火」の無料解説で読める |
+| 合計 | 4/5 | Opusエージェントによる独立採点 |
+
+判定:全文有料。
+価格:300円(ベース300円。満点でない・6,000字未満・シリーズ加点なし)。
+※4点ちょうどのため、独自性が0と見られると3点(一部有料)になる境界線上。
+締めの型:(a)読者への問いかけ
+本文(記号・空白除く、おまけ・タグ・判定欄を含まない):実測 5,075字。
+
+🎨 カバーイラスト作成用プロンプト(note推奨サイズ 1280×670、横長1.91:1)
+A split-scene wide illustration: on the left, Edo-period Tokyo at night with wooden rooftops, fire watchtower and firemen with matoi standards against an orange glow; on the right, 1666 London with timber houses and the silhouette of old St Paul's Cathedral under the same orange sky; the two scenes blend in the middle along a river reflecting the flames. Painterly realism, palette of ember orange, indigo night and smoky gray. Wide 1.91:1, open sky upper area for a title. Dramatic but not gruesome, high detail.
+Negative: text, letters, watermark, logo, gore, cartoon style, low resolution.
+
+⚠️ Opusモデルによるファクトチェックを2回実施済み
+- 1回目(本文とおまけ全体)で修正:幕府の復興の16万両は「家の間口に応じた下賜金」に。国技館は回向院の「隣」ではなく境内に建てられた。定火消の合図は太鼓。ウォートルスはアイルランド出身。「いまの東京」を「かつての江戸」に。ユベールの自白は船長の証言と食い違っていたと書き直し。レンは初出で紹介。採点後の整理として、5章の理由の番号を1〜4に統一し、重複していた「200年あまり」の文と「とも言えます」の多用を削った。銀座煉瓦街の空き家の一文と、記念塔の高さ(約61m)を追加
+- 2回目(1回目のあとに追加・変更した文):FC2_Fire
 -->
